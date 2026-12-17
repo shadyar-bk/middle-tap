@@ -1,0 +1,31 @@
+{
+  "id": "middle-tap",
+  "name": "MiddleTap",
+  "version": "1.0.0",
+  "summary": "Middle-click with a three-finger trackpad tap.",
+  "description": "Tap and release three fingers without sliding. Requires Accessibility to send a middle-click. Contact positions are processed locally and discarded.",
+  "category": "System",
+  "kit": {
+    "abi": 1,
+    "minAPI": "1.35.0"
+  },
+  "minAppVersion": "17.0.0",
+  "capabilities": [
+    "accessibility"
+  ],
+  "surfaces": [
+    "settings-pane"
+  ],
+  "icon": "MiddleTap.icon",
+  "creator": {
+    "name": "Local",
+    "kind": "community",
+    "avatar": "Creator.png"
+  },
+  "screenshots": [],
+  "keywords": [
+    "trackpad",
+    "middle click",
+    "tap"
+  ]
+}

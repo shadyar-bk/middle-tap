@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+.DS_Store
+shots/
+/*.icon
+/.droppykit/*.icon
+
+!/.droppykit/MiddleTap.icon/
+/Local/
+/.cursor/
+/.mcp.json
