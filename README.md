@@ -20,11 +20,21 @@ git clone --depth 1 --branch v1.35.0 https://gitlab.com/droppyformac1/droppykit.
 git -C "$DROPPYKIT_ROOT" rev-parse HEAD
 ```
 
-The expected commit is `9627ba67293990625e1d3d425cdf11da081d0d67`. The path above is the default. To use another checkout, set `DROPPYKIT_ROOT` to its absolute path. The build looks for Droppy in `~/Applications/Droppy.app`. Set `DROPPY_APP` if needed.
+The expected commit is `9627ba67293990625e1d3d425cdf11da081d0d67`. The path above is the default. To use another checkout, set `DROPPYKIT_ROOT` to its absolute path.
+
+### Official SDK build
+
+With Xcode 26 or later selected, run the [DroppyKit build tool](https://getdroppy.app/docs/droppykit/add-spm) from the project root. It builds a universal bundle and validates dynamic linkage. Never distribute bare SwiftPM output because it can embed a second copy of DroppyKit.
 
 ```sh
-# For a system-wide installation, uncomment the next line.
-# export DROPPY_APP="/Applications/Droppy.app"
+"$DROPPYKIT_ROOT/Scripts/droppykit" build
+```
+
+### Local build with Command Line Tools
+
+Install Droppy 17 or later. The script checks `/Applications/Droppy.app` first, then `~/Applications/Droppy.app`. It uses the first copy containing the DroppyKit framework binary and prints the selected path.
+
+```sh
 bash Tools/build.sh
 ```
 
