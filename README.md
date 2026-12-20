@@ -4,9 +4,33 @@
 
 Try it on a link to open it in a new tab in browsers that support middle-click.
 
-## Build from source
+## Tell your agent
 
-You’ll need **Droppy 17 or later**, Swift 6.2 or later, Git and Python 3. The local build uses Apple’s Command Line Tools and targets your Mac’s architecture. There’s no prebuilt download yet.
+Copy this prompt into a coding agent that can run commands on your Mac.
+
+```text
+Build and set up MiddleTap for me on this Mac.
+
+1. Check for Droppy 17+, Apple’s Command Line Tools, Swift 6.2+, Git
+   and Python 3. Ask before installing anything missing.
+2. Clone https://github.com/shadyar-bk/middle-tap.git or reuse my
+   checkout without overwriting local changes. Read AGENTS.md and README.md.
+3. Follow the README to get DroppyKit v1.35.0 outside the project.
+   Verify its commit against the README, then run bash Tools/build.sh
+   from the MiddleTap root. Stop and explain any failed check.
+4. Show me the verified .build/MiddleTap.droplet in Finder. Ask before
+   adding it to Droppy under Settings → Store → Local droplets.
+   If you can’t control the app, walk me through those steps.
+5. Let me approve this build, grant Droppy Accessibility access and
+   enable Three-finger middle-click. Keep approval prompts enabled.
+   Guide me through testing a tap on a link and a three-finger drag.
+```
+
+## Set it up yourself
+
+### Build from source
+
+You’ll need **Droppy 17 or later**, Swift 6.2 or later, Git and Python 3. The local build uses Apple’s Command Line Tools and targets your Mac’s architecture. You don’t need an Apple Developer ID certificate for this local build.
 
 Clone the project and the pinned DroppyKit SDK once, keeping the SDK outside the project.
 
@@ -19,7 +43,7 @@ bash Tools/build.sh
 
 Already have both checkouts? Run just `bash Tools/build.sh` from the project root. The script looks for Droppy in `/Applications` first, then `~/Applications`.
 
-## Install and use
+### Install and use
 
 1. In Droppy, open **Settings → Store → Local droplets**.
 2. Select `.build/MiddleTap.droplet` and approve this build only. Press **⌘⇧G** in the file picker to enter the hidden folder’s path.
